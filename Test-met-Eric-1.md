@@ -50,3 +50,5 @@ Eric is 48 jaar oud en woont in Amsterdam. Hij heeft interaction design gestudee
 - Gamen
 
 ## Nuttige info
+- Momenteel gaat het selecteren van tekst op basis van HTML opbouw. Met cijfers is dit handig, maar zonder cijfers zou dit niet duidelijk zijn. Ik wil zelf dat je geen rekening hoeft te houden met de opbouw van de tekst.
+- Hij kan niet dubbelklikken of meerdere knoppen makkelijk indrukken. Dit kan dus niet gebruikt worden om tekst te selecteren.
