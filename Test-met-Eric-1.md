@@ -30,4 +30,23 @@ Persoonlijke vragen voor Erik:
 ## Prototype
 Het prototype waar wij aan gewerkt hebben kopieert tekst naar je clipboard op basis van spraak. Hierbij hebben wij een paar 'key' woorden die je moet zeggen zodat de computer je begrijpt. Je moet namelijk beginnen met het woord 'kopieer'. Vervolgens kun je zeggen 'alinea' met een cijfer er achter om aan te duiden welke alinea je wil kopiëren. Daarna kun je eventueel zeggen 'paragraaf' met een cijfer als je alleen die specifieke paragraaf wil kopiëren. 
 
-## Antwoorden / Interessante info
+## Eric
+Eric is 48 jaar oud en woont in Amsterdam. Hij heeft interaction design gestudeerd aan de HKU (heeft Koop ook gestudeerd). Hij houdt zich bezig me toegankelijkheid van o.a. openbare omgevingen. Zelf is hij fysiek beperkt en zit hij in een rolstoel. Tijdens de zwangerschap zijn spieren vergroeid waardoor zijn handen en voeten krom zijn gaan staan.
+
+### Setup om media devices te gebruiken:
+- Game muis met hoge DPI
+- Toetsenbord met lage travel
+- Stylus om preciezer op touchscreen te werken
+
+### Heeft moeite met:
+- Meerdere toetsen klikken
+- Dubbel klikken
+- Van linker naar rechter muis knop
+
+### Zou graag met stem:
+- (Snel) teksten selecteren
+- Opmaak van tekst kunnen doen
+- Ultiem hele computer besturen
+- Gamen
+
+## Nuttige info
