@@ -55,5 +55,8 @@ Eric is 48 jaar oud en woont in Amsterdam. Hij heeft interaction design gestudee
 - Wel kan hij z'n muis besturen, dus je kan wel het beginpunt aangeven.
 - Het was vaak onbekend of de fouten in de test door spraakfouten kwamen, of doordat de code niet werkt. Het is dus handig om je gesproken tekst op het scherm te zien.
 - De knop was oke als start, maar met spraak zou handiger zijn.
+
+
 - Zou leuk zijn als er elementen van Eric terug te vinden zijn. (met spraak muziekje afspelen?)
 - Visuele items stylen op basis van zijn hobbies (D&D)
+- Voeg gekke dingen toe
