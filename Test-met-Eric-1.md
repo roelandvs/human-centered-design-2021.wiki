@@ -60,3 +60,5 @@ Eric is 48 jaar oud en woont in Amsterdam. Hij heeft interaction design gestudee
 - Zou leuk zijn als er elementen van Eric terug te vinden zijn. (met spraak muziekje afspelen?)
 - Visuele items stylen op basis van zijn hobbies (D&D)
 - Voeg gekke dingen toe
+- Ben ik het eens met Eric?
+- Wees origineel, wees creatief!
