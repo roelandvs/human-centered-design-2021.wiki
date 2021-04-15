@@ -57,7 +57,7 @@ Het voordeel van een knop is dat je daar een bepaalde shortcut aan kan verbinden
 # Inzichten
 Ik heb enorm veel uit deze test gehaald. Door stap voor stap door het prototype heen te lopen en per stap vragen te stellen kreeg ik erg veel nuttige informatie. Samengevat zijn dit de inzichten:
 - `Het is handig om een visuele indicatie te krijgen dat er een voice assistent beschikbaar is`
-- `Als startwoord dacht hij als eerste aan "luisteren"
+- `Als startwoord dacht hij als eerste aan "luisteren"`
 - `Het woord "tot" als keywoord is niet handig want dit kan in je tekst voor komen` (denk goed over de keywoorden na)
 - `Te veel stappen in het spraakproces zijn niet handig en best lastig`
 - `Door meerdere woorden achter elkaar te zeggen kan je kopieer opdrachten specifieker maken ipv één woord zeggen en later aangeven welke van dit woord je bedoeld`
