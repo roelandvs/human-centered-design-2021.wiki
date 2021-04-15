@@ -62,6 +62,7 @@ Ik heb enorm veel uit deze test gehaald. Door stap voor stap door het prototype 
 - `Te veel stappen in het spraakproces zijn niet handig en best lastig`
 - `Door meerdere woorden achter elkaar te zeggen kan je kopieer opdrachten specifieker maken ipv één woord zeggen en later aangeven welke van dit woord je bedoeld`
 (Je moet dan wel aangeven wanneer er nog maar 1 match is van die exacte woorden reekt)
+- `Het is handig om de zoekwoorden die hij spreekt gelijk te tonen in de tekst, zodat je direct feedback hebt op wat je probeert te matchen`
 - `Hij had (verrassend voor mij) voorkeur voor een button ipv een voice command`
 - `Een button is handig want je kan er een keyboard shortcut aan te verbinden`
 - `Je kunt je button gebruiken om verschillende stappen aan te duiden`
