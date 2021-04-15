@@ -3,17 +3,39 @@
 Om me voor te bereiden op de test met Eric had ik twee concepten bedacht. Deze had ik een concepten had ik uitgewerkt in Figma. De prototypes waren erg minimaal, maar met de juiste vragen valt er erg veel informatie uit te halen. Verder was het ook handig om een beperkt prototype te testen aangezien het gaat om het testen van de idee, niet te technische werking.
 
 # Vragen
-### Vragen voor spraak test:
+Ik had mijn vragen opgedeeld op basis van de stap waarin Eric zich in het prototype bevind. Bij de stappen probeerde ik Eric niet te veel aan te sturen, en zo veel mogelijk aan hem te vragen. Bij Eric is het belangrijk om te vragen wat hij denkt aangezien hij zelf niet snel uitspreek wat hij denkt.
 
-## Nuttige punten
-- Momenteel gaat het selecteren van tekst op basis van HTML opbouw. Met cijfers is dit handig, maar zonder cijfers zou dit niet duidelijk zijn. Ik wil zelf dat je geen rekening hoeft te houden met de opbouw van de tekst.
-- Hij kan niet dubbelklikken of meerdere knoppen makkelijk indrukken. Dit kan dus niet gebruikt worden om tekst te selecteren.
-- Wel kan hij z'n muis besturen, dus je kan wel het beginpunt aangeven.
-- Het was vaak onbekend of de fouten in de test door spraakfouten kwamen, of doordat de code niet werkt. Het is dus handig om je gesproken tekst op het scherm te zien.
-- De knop was oke als start, maar met spraak zou handiger zijn.
+[Link naar prototype](https://www.figma.com/proto/CoWIuXh7w0LyivBQZkbCp2/VUI?page-id=0%3A1&node-id=6%3A2&viewport=-1994%2C1163%2C1.1407177448272705&scaling=min-zoom)
 
-- Zou leuk zijn als er elementen van Eric terug te vinden zijn. (met spraak muziekje afspelen?)
-- Visuele items stylen op basis van zijn hobbies (D&D)
-- Voeg gekke dingen toe
-- Ben ik het eens met Eric?
-- Wees origineel, wees creatief!
+### Concept 1
+**Stap 1**
+- Hoe verwacht je dat je nu een voice command kan starten? (lastige vraag, maar kijken waar zijn eerste gedachte heen gaat)
+
+**Stap 2**
+- Wat zou je hier zeggen? (snapt hij de instructies in de balk)
+- Wat kan er op de lijnen? (zegt hij meerdere woorden, of 1 woord)
+
+**Stap 4**
+- Wat zou je hier uitvoeren?
+
+**Stap 5**
+- Is het duidelijk is wat de bedoeling hier is?
+
+**Na concept 1**
+- Wat vond je van de stappen waarin het proces is ingedeeld?
+- Waren er specifieke punten die je goed of slecht vond?
+- Heb je nog andere feedback of iets dat je wil toevoegen?
+
+### Concept 2
+**Eerste aantal stappen zelfde vragen**
+**Stap 4**
+- Wat verwacht je hier te kunnen selecteren?
+
+**Vragen na beide test**
+- Wat vond je van deze versie?
+- Had een voorkeur voor een van de versies?
+- Heb je nog andere feedback of iets dat je wil toevoegen?
+
+# Inzichten
+De test gingen niet helemaal als gepland, maar ik heb er wel meer inzichten uit gehaald dan ik verwacht had.
+
