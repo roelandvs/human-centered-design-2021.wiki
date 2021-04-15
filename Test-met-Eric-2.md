@@ -55,16 +55,21 @@ Het voordeel van een knop is dat je daar een bepaalde shortcut aan kan verbinden
 
 
 # Inzichten
-Ik heb enorm veel uit deze test gehaald. Door stap voor stap door het prototype heen te lopen en per stap vragen te stellen kreeg ik erg veel nuttige informatie. Samengevat zijn dit de inzichten:
+Ik heb enorm veel uit deze test gehaald. Door stap voor stap door het prototype heen te lopen en per stap vragen te stellen kreeg ik erg veel nuttige informatie. 
+
+Samengevat zijn dit de inzichten van mijn test:
 - `Het is handig om een visuele indicatie te krijgen dat er een voice assistent beschikbaar is`
 - `Als startwoord dacht hij als eerste aan "luisteren"`
 - `Het woord "tot" als keywoord is niet handig want dit kan in je tekst voor komen` (denk goed over de keywoorden na)
 - `Te veel stappen in het spraakproces zijn niet handig en best lastig`
 - `Door meerdere woorden achter elkaar te zeggen kan je kopieer opdrachten specifieker maken ipv één woord zeggen en later aangeven welke van dit woord je bedoeld`
-(Je moet dan wel aangeven wanneer er nog maar 1 match is van die exacte woorden reekt)
+(Je moet dan wel aangeven wanneer er nog maar 1 match is van die exacte woorden reeks)
 - `Het is handig om de zoekwoorden die hij spreekt gelijk te tonen in de tekst, zodat je direct feedback hebt op wat je probeert te matchen`
 - `Hij had (verrassend voor mij) voorkeur voor een button ipv een voice command`
-- `Een button is handig want je kan er een keyboard shortcut aan te verbinden`
+- `Een button is handig want je kan er een keyboard short-cut aan te verbinden`
 - `Je kunt je button gebruiken om verschillende stappen aan te duiden`
 - `Een button voorkomt veel problemen met het bewegen van je muis`
 
+Ook kreeg ik een aantal inzichten via test van andere studenten:
+- `Als de app naar je luistert is het goed om daar een indicatie van te krijgen, bijvoorbeeld zoals Google assistent dat doet met drie springende puntjes.`
+- `Het is in elke staat handig met een VUI om feedback op een manier te krijgen. Als de voice assisten laadt, als hij aan het praten is,als hij naar jou spraak luisterd etc. Maak duidelijk wat er gebeurd.
