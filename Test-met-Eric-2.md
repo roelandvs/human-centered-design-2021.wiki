@@ -72,4 +72,4 @@ Samengevat zijn dit de inzichten van mijn test:
 
 Ook kreeg ik een aantal inzichten via test van andere studenten:
 - `Als de app naar je luistert is het goed om daar een indicatie van te krijgen, bijvoorbeeld zoals Google assistent dat doet met drie springende puntjes.`
-- `Het is in elke staat handig met een VUI om feedback op een manier te krijgen. Als de voice assisten laadt, als hij aan het praten is,als hij naar jou spraak luisterd etc. Maak duidelijk wat er gebeurd.
+- `Het is in elke staat handig met een VUI om feedback op een manier te krijgen. Als de voice assisten laadt, als hij aan het praten is,als hij naar jou spraak luisterd etc. Maak duidelijk wat er gebeurd.`
