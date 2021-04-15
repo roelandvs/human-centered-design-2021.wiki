@@ -37,13 +37,33 @@ Ik had mijn vragen opgedeeld op basis van de stap waarin Eric zich in het protot
 - Heb je nog andere feedback of iets dat je wil toevoegen?
 
 # Antwoorden
+Deze antwoorden zijn geparafraseerd zodat ze voornamelijk het inzicht wat ik er uit haal tonen. Verder worden er meerderen vragen gesteld, maar staan hier alleen de inzichtvolle antwoorden.
+
 **Hoe verwacht je dat je nu een voice command kan starten? (lastige vraag, maar kijken waar zijn eerste gedachte heen gaat)**  
 Lastige vraag. Ik zou een indicatie willen zien dat je überhaupt iets met spraak zou kunnen doen. Als startwoord zou ik bijvoorbeeld "luisteren" gebruiken.
 
-**Wat zou je hier zeggen? (snapt hij de instructies in de balk)**
-Het staat er letterlijk. Dus ik zou zeggen "Selecteer vanaf "Het duurt" tot "Weer gevuld zijn". Het zou handig zijn als hij gelijk direct op de pagina highlight welke woorden ik selecteer. Dus hoe meer woorden je zegt hoe preciezer hij weet wat je wil selecteren.
+**Wat zou je hier zeggen? (snapt hij de instructies in de balk)**  
+Het staat er letterlijk. Dus ik zou zeggen "Selecteer vanaf "Het duurt" tot "Weer gevuld zijn". Het zou handig zijn als hij gelijk direct op de pagina highlight welke woorden ik selecteer. Dus hoe meer woorden je zegt hoe preciezer hij weet wat je wil selecteren. Ook moet je oppassen met "tot" want als dit in de zin zit zou hij stoppen.
+
+Het zou handig zijn als je zelf kan aangeven op wat voor manier hij visueel toont dat hij met je mee luistert. Bijvoorbeeld woorden onderstrepen of woorden dik gedrukt etc.
+
+**De "klopt dit stap"**   
+Het zou voor mij handiger zijn als de tekst gewoon al geselecteerd is automatisch op de pagina. Dan zou je niet nog deze stap hoeven toe te voegen. Aan de andere kant is het wel handig om ergens nog een stap te hebben waarmee je het kunt bevestigen. Maar je kunt bijvoorbeeld aan het einde zeggen "geselecteerde kopiëren".
+
+**Wat zou je fijner vinden met voice command starten of met een button**  
+Het voordeel van een knop is dat je daar een bepaalde shortcut aan kan verbinden. Verder brainstormend zou je met een knop ook kunnen doen dat als je hem de eerste keer indrukt dat hij begint met luisteren, dan zeg je de begin woorden, vervolgens klik je hem weer en dan zeg je de eindwoorden die je wil selecteren, en dan ben je gelijk klaar! Je hoeft hiervoor niet veel je vingers te bewegen, je hoeft ook niet snel achter elkaar te klikken, en je hebt alleen 1 knop nodig.
 
 
 # Inzichten
-De test gingen niet helemaal als gepland, maar ik heb er wel meer inzichten uit gehaald dan ik verwacht had. Na een deel van de eerste test was het al duidelijk dat mijn concept niet is wat Eric wil hebben. 
+Ik heb enorm veel uit deze test gehaald. Door stap voor stap door het prototype heen te lopen en per stap vragen te stellen kreeg ik erg veel nuttige informatie. Samengevat zijn dit de inzichten:
+- `Het is handig om een visuele indicatie te krijgen dat er een voice assistent beschikbaar is`
+- `Als startwoord dacht hij als eerste aan "luisteren"
+- `Het woord "tot" als keywoord is niet handig want dit kan in je tekst voor komen` (denk goed over de keywoorden na)
+- `Te veel stappen in het spraakproces zijn niet handig en best lastig`
+- `Door meerdere woorden achter elkaar te zeggen kan je kopieer opdrachten specifieker maken ipv één woord zeggen en later aangeven welke van dit woord je bedoeld`
+(Je moet dan wel aangeven wanneer er nog maar 1 match is van die exacte woorden reekt)
+- `Hij had (verrassend voor mij) voorkeur voor een button ipv een voice command`
+- `Een button is handig want je kan er een keyboard shortcut aan te verbinden`
+- `Je kunt je button gebruiken om verschillende stappen aan te duiden`
+- `Een button voorkomt veel problemen met het bewegen van je muis`
 
