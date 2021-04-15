@@ -36,6 +36,14 @@ Ik had mijn vragen opgedeeld op basis van de stap waarin Eric zich in het protot
 - Had een voorkeur voor een van de versies?
 - Heb je nog andere feedback of iets dat je wil toevoegen?
 
+# Antwoorden
+**Hoe verwacht je dat je nu een voice command kan starten? (lastige vraag, maar kijken waar zijn eerste gedachte heen gaat)**  
+Lastige vraag. Ik zou een indicatie willen zien dat je überhaupt iets met spraak zou kunnen doen. Als startwoord zou ik bijvoorbeeld "luisteren" gebruiken.
+
+**Wat zou je hier zeggen? (snapt hij de instructies in de balk)**
+Het staat er letterlijk. Dus ik zou zeggen "Selecteer vanaf "Het duurt" tot "Weer gevuld zijn". Het zou handig zijn als hij gelijk direct op de pagina highlight welke woorden ik selecteer. Dus hoe meer woorden je zegt hoe preciezer hij weet wat je wil selecteren.
+
+
 # Inzichten
-De test gingen niet helemaal als gepland, maar ik heb er wel meer inzichten uit gehaald dan ik verwacht had.
+De test gingen niet helemaal als gepland, maar ik heb er wel meer inzichten uit gehaald dan ik verwacht had. Na een deel van de eerste test was het al duidelijk dat mijn concept niet is wat Eric wil hebben. 
 
