@@ -17,7 +17,21 @@ Ik had tijdens de vorige test twee verschillende versies met een andere manier o
 
 Als je toch een short-cut gaat gebruiken is de knop niet meer nodig. Daarom laat ik bij deze versie het kopiëren starten door een shortcut. De spatie lijkt mij het meest comfortabel voor Eric aangezien deze het grootste is. Hierbij denk ik aan de spatie 3 seconde ingedrukt houden, om te voorkomen dat je hem per ongeluk start.
 
-# Aannames?
 # Vragen
+**Stap 1**  
+- Wat zou je een comfortabele short-cut vinden om de speech recognition te starten?
+
+**Stap 2**
+- Wat vind je van de melding in de balk onderaan? (Is deze duidelijk)
+- Is het duidelijk dat de app nu naar jou spraak luistert? Zo nee wat zou je hierbij helpen?
+
+**Stap 3**
+- Vind je het highlighten van je gesproken woorden op de pagina van toegevoegde waarde, of leidt dit af?
+- Vind jij deze stap handig, of is het beter om deze tussenstap weg te laten?
+
+**Stap 4**
+- 
+
+# Aannames
 # Antwoorden
 # Inzichten
