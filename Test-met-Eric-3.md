@@ -1,1 +1,23 @@
-fd
+# Concept
+<img width="1421" alt="Screenshot 2021-04-22 at 12 46 29" src="https://user-images.githubusercontent.com/59770136/115711401-be0cab80-a373-11eb-8dd6-ab8a7718268b.png">
+
+[Link naar prototype](https://www.figma.com/proto/IQmXc9TfQgCk4cDwVrOlaR/VUI-2?page-id=0%3A1&node-id=1%3A2&viewport=1280%2C493%2C0.17925964295864105&scaling=min-zoom)
+
+
+Dit concept is een iteratie op basis van de vorige test. Hierbij heb ik me op een aantal punten gefocust:
+
+### Het aantal stappen verminderen (een sneller proces)
+Dit heb ik gedaan door het selecteren van het begin van de tekst die je wil kopiëren niet meer afhankelijk te maken van 1 woord. Met 1 woord zijn er namelijk meerdere overeenkomsten op 1 pagina, waardoor je vervolgens moest aangeven welke je bedoeld van de meerdere mogelijkheden. In versie 2 kan je meerdere woorden inspreken, waarbij hij aangeeft wanneer je combinatie van woorden uniek is. Dit doet hij door aan te geven hoeveel matches er op de pagina zijn, en als hij uniek is de kleur van de woorden groen te maken. 
+
+### Meer directe feedback
+Feedback is bij een VUI belangrijk aangezien je niet veel visuele indicaties krijgt van waar de applicatie mee bezig is. Het was daarom bij deze versie belangrijk om feedback te krijgen. Ik heb een bolletje toegevoegd die groter en kleiner wordt als de VUI naar je luisterd, zodat je weet wanneer het mogelijk is om te praten. Verder wordt in real time elk woord dat je op de pagina 'zoekt' gehighlight met een blauwe achtergrond en als je woorden combinatie uniek is dan wordt de achtergrond groen. In de balk onderaan de pagina staat naast de woorden die je spreekt ook een indicatie van hoe veel matches er zijn van je gesproken woorden combinatie. Ten slotte staat er nog in de balk onderaan de pagina elk woord wat je spreekt (zodat je weet of de speech recognition goed werkt), en wat de stap is die je moet uitvoeren.
+
+### Het starten van de applicatie
+Ik had tijdens de vorige test twee verschillende versies met een andere manier om de applicatie te laten starten/beginnen. Bij de eerste versie deed dit door middel van een spraak opdracht zoals "start kopiëren". Bij de tweede versie deed ik dit door middel van een knop die in je scherm staat. Hij vond de knop fijner o.a. omdat je hier een short-cut aan kon verbinden. 
+
+Als je toch een short-cut gaat gebruiken is de knop niet meer nodig. Daarom laat ik bij deze versie het kopiëren starten door een shortcut. De spatie lijkt mij het meest comfortabel voor Eric aangezien deze het grootste is. Hierbij denk ik aan de spatie 3 seconde ingedrukt houden, om te voorkomen dat je hem per ongeluk start.
+
+# Aannames?
+# Vragen
+# Antwoorden
+# Inzichten
