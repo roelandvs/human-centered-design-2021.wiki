@@ -40,7 +40,14 @@ Als je toch een short-cut gaat gebruiken is de knop niet meer nodig. Daarom laat
 
 # Aannames
 - Het starten van de applicatie zonder knop is fijner aangezien er geen knop constant in je scherm staat
-- De vermindering van het aantal stappen is meer wat Eric wil
+- De vermindering van het aantal stappen zal sneller en fijner werken
+- Er wordt genoeg feedback gegeven
 
 # Antwoorden
+
+
 # Inzichten
+- Dingen
+- Dingen
+- Dingen
+- Dingen
