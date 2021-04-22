@@ -9,8 +9,10 @@ Dit concept is een iteratie op basis van de vorige test. Hierbij heb ik me op ee
 ### Het aantal stappen verminderen (een sneller proces)
 Dit heb ik gedaan door het selecteren van het begin van de tekst die je wil kopiëren niet meer afhankelijk te maken van 1 woord. Met 1 woord zijn er namelijk meerdere overeenkomsten op 1 pagina, waardoor je vervolgens moest aangeven welke je bedoeld van de meerdere mogelijkheden. In versie 2 kan je meerdere woorden inspreken, waarbij hij aangeeft wanneer je combinatie van woorden uniek is. Dit doet hij door aan te geven hoeveel matches er op de pagina zijn, en als hij uniek is de kleur van de woorden groen te maken. 
 
+Verder heb ik ook aangepast hoe de app naar de volgende 'stap' gaat. Bij de eerste versie moest je zeggen: "selecteer" "vanaf" <begin van tekst> "tot" <einde tekst>. En daarna nog de specifieker aanduiden wat je precies bedoelde. Bij dit nieuwe prototype hoeft dit niet meer. Als je start luistert hij gelijk naar het <begin van tekst>. Als je dan een seconde stil bent gaat hij automatisch luisteren naar <einde van tekst>. Deze splitsing van "selecteer <begin>" en "selecteer <einde>" zorgen er voor dat je niet een extra stap hoeft te doen van de oude versie, en je spreek minder tekst uit doordat je niet zelf hoeft aan te geven naar de volgende te willen gaan.
+
 ### Meer directe feedback
-Feedback is bij een VUI belangrijk aangezien je niet veel visuele indicaties krijgt van waar de applicatie mee bezig is. Het was daarom bij deze versie belangrijk om feedback te krijgen. Ik heb een bolletje toegevoegd die groter en kleiner wordt als de VUI naar je luisterd, zodat je weet wanneer het mogelijk is om te praten. Verder wordt in real time elk woord dat je op de pagina 'zoekt' gehighlight met een blauwe achtergrond en als je woorden combinatie uniek is dan wordt de achtergrond groen. In de balk onderaan de pagina staat naast de woorden die je spreekt ook een indicatie van hoe veel matches er zijn van je gesproken woorden combinatie. Ten slotte staat er nog in de balk onderaan de pagina elk woord wat je spreekt (zodat je weet of de speech recognition goed werkt), en wat de stap is die je moet uitvoeren.
+Feedback is bij een VUI belangrijk aangezien je niet veel visuele indicaties krijgt van waar de applicatie mee bezig is. Het was daarom bij deze versie belangrijk om feedback te krijgen. Ik heb een bolletje toegevoegd die groter en kleiner wordt als de VUI naar je luistert, zodat je weet wanneer het mogelijk is om te praten. Verder wordt in real time elk woord dat je op de pagina 'zoekt' gehighlight met een blauwe achtergrond en als je woorden combinatie uniek is dan wordt de achtergrond groen. In de balk onderaan de pagina staat naast de woorden die je spreekt ook een indicatie van hoe veel matches er zijn van je gesproken woorden combinatie. Ten slotte staat er nog in de balk onderaan de pagina elk woord wat je spreekt (zodat je weet of de speech recognition goed werkt), en wat de stap is die je moet uitvoeren.
 
 ### Het starten van de applicatie
 Ik had tijdens de vorige test twee verschillende versies met een andere manier om de applicatie te laten starten/beginnen. Bij de eerste versie deed dit door middel van een spraak opdracht zoals "start kopiëren". Bij de tweede versie deed ik dit door middel van een knop die in je scherm staat. Hij vond de knop fijner o.a. omdat je hier een short-cut aan kon verbinden. 
@@ -30,8 +32,15 @@ Als je toch een short-cut gaat gebruiken is de knop niet meer nodig. Daarom laat
 - Vind jij deze stap handig, of is het beter om deze tussenstap weg te laten?
 
 **Stap 4**
-- 
+- Hoe zou jij willen dat er aangeduid wordt dat er nog maar 1 match op de pagina is?
+
+**Achteraf**
+- Heb je nog algemene ideeën of feedback over di concept?
+- Is er iets dat toegevoegd kan worden aan het concept om dit voor jou leuker te maken om te gebruiken? (Bijvoorbeeld een spelelement, of dat hij je een grap kan vertellen)
 
 # Aannames
+- Het starten van de applicatie zonder knop is fijner aangezien er geen knop constant in je scherm staat
+- De vermindering van het aantal stappen is meer wat Eric wil
+
 # Antwoorden
 # Inzichten
