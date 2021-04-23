@@ -44,7 +44,20 @@ Als je toch een short-cut gaat gebruiken is de knop niet meer nodig. Daarom laat
 - Er wordt genoeg feedback gegeven
 
 # Antwoorden
+**Wat zou je een comfortabele short-cut vinden om de speech recognition te starten?**
+(Het blijkt dus dat die short-cut niet handig was voor Eric zelf, maar een kennis van hem)
+Het gaat er mij eigenlijk meer om dat ik mijn hand op de muis wil houden. Als ik eenmaal mijn hand op de muis heb vind ik het lastig om hem los te laten en weer naar het toetsenbord te gaan. Daarom vind ik spraak ook handig om mee te werken.
 
+**Vind je de feedback op deze pagina duidelijk?**  
+Ja, maar je zou hem nog een andere kleur kunnen geven om hem meer te laten opvallen.
+- **Dus je zou willen dat de balk meer opvalt?**
+Ja nou wellicht eigenlijk ook niet. Maar dan zou ik wel het feedback bolletje meer naar het midden verplaatsen, want als ik de tekst lees staat dat bolletje dan wel erg ver weg, buiten mijn gezichtsveld.
+
+**Vind je het highlighten van je gesproken woorden op de pagina van toegevoegde waarde, of leidt dit af?**  
+Ja ik vind dit wel fijn. Het is namelijk een goede feedback loop om te laten zien dat wat je selecteert wel echt is wat je wil selecteren. 
+
+- **Hij klikt naar de volgende stap, waar de tekst groen is en zegt gelijk "Ja precies"** (Goed teken)
+** Is dit duidelijke feedback 
 
 # Inzichten
 - Dingen
