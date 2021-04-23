@@ -44,23 +44,33 @@ Als je toch een short-cut gaat gebruiken is de knop niet meer nodig. Daarom laat
 - Er wordt genoeg feedback gegeven
 
 # Antwoorden
-**Wat zou je een comfortabele short-cut vinden om de speech recognition te starten?**
+Hier staan de antwoorden die voor mij nuttig waren. De tekst die Eric spreek is geparafraseerd.  
+
+### Wat zou je een comfortabele short-cut vinden om de speech recognition te starten?
 (Het blijkt dus dat die short-cut niet handig was voor Eric zelf, maar een kennis van hem)
 Het gaat er mij eigenlijk meer om dat ik mijn hand op de muis wil houden. Als ik eenmaal mijn hand op de muis heb vind ik het lastig om hem los te laten en weer naar het toetsenbord te gaan. Daarom vind ik spraak ook handig om mee te werken.
 
-**Vind je de feedback op deze pagina duidelijk?**  
+### Vind je de feedback op deze pagina duidelijk?  
 Ja, maar je zou hem nog een andere kleur kunnen geven om hem meer te laten opvallen.
 - **Dus je zou willen dat de balk meer opvalt?**
 Ja nou wellicht eigenlijk ook niet. Maar dan zou ik wel het feedback bolletje meer naar het midden verplaatsen, want als ik de tekst lees staat dat bolletje dan wel erg ver weg, buiten mijn gezichtsveld.
 
-**Vind je het highlighten van je gesproken woorden op de pagina van toegevoegde waarde, of leidt dit af?**  
+### Vind je het highlighten van je gesproken woorden op de pagina van toegevoegde waarde, of leidt dit af?  
 Ja ik vind dit wel fijn. Het is namelijk een goede feedback loop om te laten zien dat wat je selecteert wel echt is wat je wil selecteren. 
 
-**Is dit duidelijke feedback voor deze stap?**  
+### Is dit duidelijke feedback voor deze stap?  
 <Hij klikt naar de volgende stap, waar de tekst groen is en zegt gelijk "Ja precies"> (Goed teken).
 Ja. Je zegt alleen dat als je stopt met praten dat hij automatisch verder gaat. Ik zou goed zelf testen hoe lang je stil bent voordat hij verder gaat. Sommige mensen praten namelijk snel, en sommige wat slomer. Ook zou ik nadenken over wat er gebeurd als je niet de goede tekst geselecteerd hebt. Wel staat er in de balk "U kunt spreken tot" en dat is logisch.
 
-Je moet ook goed nadenken over het einde. Want het einde weet je vantevoren al, dus dan moet je het juiste aantal woorden voor het einde zeggen om het uniek te maken. Dus daar moet je ook goed over nadenken.
+Je moet ook goed nadenken over het einde. Want het einde weet je van tevoren al, dus dan moet je het juiste aantal woorden voor het einde zeggen om het uniek te maken. Dus daar moet je ook goed over nadenken.
+
+### Zou er nog iets aan de applicatie toegevoegd kunnen worden om het een leukere ervaring voor jou te maken?
+Ik zeg je eerlijk, het gaat bij mij om efficiëntie met deze dingen. Dus het is het belangrijkst dat hij snel werkt. Maar je zou wellicht kunnen nadenken dat als hij merkt dat je vaak hetzelfde woord kopieert dat hij daar een opmerking over maakt. 
+
+### Is er verder nog een tekst die jij vaker kopieert? (voor een mogelijke short-cut?)
+Adres gegevens ofzo? Maar dat is eigenlijk belangrijker voor plakken. Je zou wellicht een template kunnen maken waar je plak mogelijkheden is plaatst. Zeker als je veel met adresboeken werkt. dat je dan bijvoorbeeld de naam noemt: "Kopieer gegevens van die en die" en dat hij dat gelijk plakt. 
+
+Je kan daarbij ook een AI ding toevoegen, dat als hij merkt dat je vaak dingen kopieert dat hij vraagt "Ik zie dat je dit vaak kopieert, wil je dit toevoegen aan je short-cuts? 
 
 # Inzichten
 - Dingen
