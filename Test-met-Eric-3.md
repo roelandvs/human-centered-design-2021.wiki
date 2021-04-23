@@ -65,7 +65,7 @@ Ja. Je zegt alleen dat als je stopt met praten dat hij automatisch verder gaat. 
 Je moet ook goed nadenken over het einde. Want het einde weet je van tevoren al, dus dan moet je het juiste aantal woorden voor het einde zeggen om het uniek te maken. Dus daar moet je ook goed over nadenken.
 
 ### Zou er nog iets aan de applicatie toegevoegd kunnen worden om het een leukere ervaring voor jou te maken?
-Ik zeg je eerlijk, het gaat bij mij om efficiëntie met deze dingen. Dus het is het belangrijkst dat hij snel werkt. Maar je zou wellicht kunnen nadenken dat als hij merkt dat je vaak hetzelfde woord kopieert dat hij daar een opmerking over maakt. 
+Ik zeg je eerlijk, het gaat bij mij om efficiëntie met deze dingen. Dus het is het belangrijkst dat hij snel werkt. Maar je zou wellicht kunnen nadenken dat als hij merkt dat je vaak hetzelfde woord kopieert dat hij daar een opmerking over maakt Haha. 
 
 ### Is er verder nog een tekst die jij vaker kopieert? (voor een mogelijke short-cut?)
 Adres gegevens ofzo? Maar dat is eigenlijk belangrijker voor plakken. Je zou wellicht een template kunnen maken waar je plak mogelijkheden is plaatst. Zeker als je veel met adresboeken werkt. dat je dan bijvoorbeeld de naam noemt: "Kopieer gegevens van die en die" en dat hij dat gelijk plakt. 
@@ -73,7 +73,16 @@ Adres gegevens ofzo? Maar dat is eigenlijk belangrijker voor plakken. Je zou wel
 Je kan daarbij ook een AI ding toevoegen, dat als hij merkt dat je vaak dingen kopieert dat hij vraagt "Ik zie dat je dit vaak kopieert, wil je dit toevoegen aan je short-cuts? 
 
 # Inzichten
-- Dingen
-- Dingen
-- Dingen
-- Dingen
+
+## Inzichten van mijn test
+- `Shortcut is niet handig om speech reconition te starten (was voor iemand anders handig)`
+- `Eric wil het lieft zijn hand altijd op de muis houden`
+- `Spraak feedback bolletje moet duidelijker in gezichtsveld komen`
+- `Custom plak shortcuts kunnen handig zijn`
+- `Zou handig zijn als hij zelf herkent wanneer je iets vaak kopieert`
+- `Moet nadenken over spraakopties voor stap terug of annuleren`
+
+## Inzichten van andermans test
+- `Het is handig als je iets selecteert om nog de optie te krijgen om het begin en het einde te verslepen`
+- `Knop om te beginnen in het scherm is fijn, zeker als je hem ook zelf kan verslepen op je scherm om hem te positioneren`
+- 
