@@ -56,8 +56,11 @@ Ja nou wellicht eigenlijk ook niet. Maar dan zou ik wel het feedback bolletje me
 **Vind je het highlighten van je gesproken woorden op de pagina van toegevoegde waarde, of leidt dit af?**  
 Ja ik vind dit wel fijn. Het is namelijk een goede feedback loop om te laten zien dat wat je selecteert wel echt is wat je wil selecteren. 
 
-- **Hij klikt naar de volgende stap, waar de tekst groen is en zegt gelijk "Ja precies"** (Goed teken)
-** Is dit duidelijke feedback 
+**Is dit duidelijke feedback voor deze stap?**  
+<Hij klikt naar de volgende stap, waar de tekst groen is en zegt gelijk "Ja precies"> (Goed teken).
+Ja. Je zegt alleen dat als je stopt met praten dat hij automatisch verder gaat. Ik zou goed zelf testen hoe lang je stil bent voordat hij verder gaat. Sommige mensen praten namelijk snel, en sommige wat slomer. Ook zou ik nadenken over wat er gebeurd als je niet de goede tekst geselecteerd hebt. Wel staat er in de balk "U kunt spreken tot" en dat is logisch.
+
+Je moet ook goed nadenken over het einde. Want het einde weet je vantevoren al, dus dan moet je het juiste aantal woorden voor het einde zeggen om het uniek te maken. Dus daar moet je ook goed over nadenken.
 
 # Inzichten
 - Dingen
