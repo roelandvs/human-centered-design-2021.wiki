@@ -81,8 +81,9 @@ Je kan daarbij ook een AI ding toevoegen, dat als hij merkt dat je vaak dingen k
 - `Custom plak shortcuts kunnen handig zijn`
 - `Zou handig zijn als hij zelf herkent wanneer je iets vaak kopieert`
 - `Moet nadenken over spraakopties voor stap terug of annuleren`
+- `Het gaat hem niet om een leuke ervaring, maar hij wil het gewoon snel`
+- `(Add nonsense hoeft niet de snelheid te beperken)`
 
 ## Inzichten van andermans test
 - `Het is handig als je iets selecteert om nog de optie te krijgen om het begin en het einde te verslepen`
 - `Knop om te beginnen in het scherm is fijn, zeker als je hem ook zelf kan verslepen op je scherm om hem te positioneren`
-- 
